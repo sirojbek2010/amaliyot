@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    max-width: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+h3 {
+    font-size: 22px;
+    font-family: cursive;
+    margin-block: 15px;
+}
+
+p {
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-bottom: 15px;
+}
+
+span {
+    font-size: 22px;
+    font-weight: 700;
+    color: green;
+    font-family: cursive;
+}
